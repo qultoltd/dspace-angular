@@ -1,7 +1,7 @@
 {
   // Kulcs szerint ábécérendben. A kulcsok többsége csak azon a példányon kérődik le,
   // ahol a mező, a szűrő vagy a böngészőindex létezik, ezért más példánnyal nem ütközik:
-  //  - dc.*, education.*: a teljes nézet táblázata a mező nevével keres rájuk
+  //  - dc.*, wine.*, education.*: a teljes nézet táblázata a mező nevével keres rájuk
   //    (getTranslation(mdEntry.key), QREPO-413);
   //  - search.filters.*: a discovery.xml szűrőneveiből képződnek; browse.*,
   //    menu.section.browse_global_by_*: a local.cfg webui.browse.index.* soraiból
@@ -58,15 +58,41 @@
 
   "browse.metadata.inventorynumber.breadcrumbs": "Böngészés azonosító szerint",
 
+  "dc.bottling.established": "Évjárat megállapítható",
+
   "dc.contributor.advisor": "Témavezető",
 
   "dc.contributor.author": "Szerző",
 
+  "dc.contributor.collector": "Begyűjtő",
+
+  "dc.contributor.descriptor": "Leíró",
+
+  "dc.contributor.digitaliser": "Digitalizáló",
+
   "dc.contributor.extadvisor": "Külső konzulens",
+
+  "dc.contributor.faculty": "Kar / intézet",
+
+  "dc.contributor.inst": "Tanszék",
+
+  "dc.contributor.org": "Egyetem",
+
+  "dc.contributor.other": "Közreműködő",
+
+  "dc.contributor.producer": "Termelő",
+
+  "dc.contributor.validator": "Ellenőrző",
+
+  "dc.coverage.collecting": "Gyűjtés helye",
 
   "dc.date.accessioned": "Rögzítés dátuma",
 
+  "dc.date.approximate": "Időbeli behatárolás",
+
   "dc.date.catalog": "Állományba vétel ideje",
+
+  "dc.date.created": "Létrehozás, gyűjtés ideje",
 
   "dc.date.issued": "Megjelenés dátuma",
 
@@ -76,11 +102,15 @@
 
   "dc.description.appendix": "Melléklet",
 
+  "dc.description.course": "Szak, szakirány",
+
   "dc.description.note": "Megjegyzés",
 
   "dc.description.provenance": "Feldolgozási előzmények",
 
   "dc.description.sponsorship": "Támogatók",
+
+  "dc.description.type": "Képzési szint",
 
   "dc.format": "Formátum",
 
@@ -110,7 +140,11 @@
 
   "dc.relation.ispartofseries": "Sorozat / jelentésszám",
 
+  "dc.rights": "Jogok",
+
   "dc.rights.access": "Hozzáférés",
+
+  "dc.source": "Forrás",
 
   "dc.subject": "Tárgyszavak",
 
@@ -131,6 +165,8 @@
   "dc.type": "Típus",
 
   "dc.type.resrep": "Jelleg",
+
+  "dc.validated": "Ellenőrizve",
 
   "education.advisor.department": "Belső konzulens – Tanszék",
 
@@ -231,4 +267,54 @@
   "vocabulary-treeview.tree.description.hierarchical_subjects_en": "Hierarchikus tárgyszavak (angolul)",
 
   "vocabulary-treeview.tree.description.hierarchical_subjects_hu": "Hierarchikus tárgyszavak (magyarul)",
+
+  "wine.bottle.extent": "Palack mérete",
+
+  "wine.bottle.measureunit": "Palackméret mértékegysége",
+
+  "wine.bottler": "Palackozó",
+
+  "wine.isproducerbottler": "A termelő és a palackozó azonos",
+
+  "wine.iswine": "Bor",
+
+  "wine.label.back": "Hátsó címke szövege",
+
+  "wine.label.designer": "Címke tervezője",
+
+  "wine.label.elements": "Címke elemei",
+
+  "wine.label.front": "Első címke szövege",
+
+  "wine.label.graphic": "Grafikai elemet tartalmaz",
+
+  "wine.label.graphicelements": "Grafikai elemek",
+
+  "wine.label.neck": "Nyakcímke szövege",
+
+  "wine.label.origin": "Eredetmegjelölés",
+
+  "wine.label.other": "Egyedi információk",
+
+  "wine.label.printer": "Címke nyomdája",
+
+  "wine.label.taxstamp": "Dugózárjegy szövege",
+
+  "wine.label.type": "Nyomás",
+
+  "wine.production.address": "Termelő címe",
+
+  "wine.production.settlement": "Termelés helye – település",
+
+  "wine.production.vineyard": "Termelés helye – dűlő",
+
+  "wine.puttonyszam": "Puttonyszám",
+
+  "wine.type.hegyaljai": "Bortípus (hegyaljai)",
+
+  "wine.type.otherdrink": "Ital típusa",
+
+  "wine.type.othername": "Ital megnevezése",
+
+  "wine.type.otherwine": "Bortípus (egyéb)",
 }

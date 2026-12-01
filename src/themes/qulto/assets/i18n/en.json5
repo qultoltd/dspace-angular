@@ -1,7 +1,7 @@
 {
   // Sorted by key. Most keys are only requested on an instance where the field,
   // filter or browse index exists, so they cannot collide with another one:
-  //  - dc.*, education.*: the full-item-page table looks them up by field name
+  //  - dc.*, wine.*, education.*: the full-item-page table looks them up by field name
   //    (getTranslation(mdEntry.key), QREPO-413);
   //  - search.filters.*: derived from the filter names in discovery.xml; browse.*,
   //    menu.section.browse_global_by_*: from webui.browse.index.* in local.cfg
@@ -56,15 +56,41 @@
 
   "browse.metadata.inventorynumber.breadcrumbs": "Browse by Identifier",
 
+  "dc.bottling.established": "Vintage determinable",
+
   "dc.contributor.advisor": "Advisor",
 
   "dc.contributor.author": "Author",
 
+  "dc.contributor.collector": "Collected by",
+
+  "dc.contributor.descriptor": "Described by",
+
+  "dc.contributor.digitaliser": "Digitised by",
+
   "dc.contributor.extadvisor": "External advisor",
+
+  "dc.contributor.faculty": "Faculty / institute",
+
+  "dc.contributor.inst": "Department",
+
+  "dc.contributor.org": "University",
+
+  "dc.contributor.other": "Contributor",
+
+  "dc.contributor.producer": "Producer",
+
+  "dc.contributor.validator": "Checked by",
+
+  "dc.coverage.collecting": "Place of collection",
 
   "dc.date.accessioned": "Date accessioned",
 
+  "dc.date.approximate": "Approximate date",
+
   "dc.date.catalog": "Date catalogued",
+
+  "dc.date.created": "Date created or collected",
 
   "dc.date.issued": "Date of Issue",
 
@@ -74,11 +100,15 @@
 
   "dc.description.appendix": "Appendix",
 
+  "dc.description.course": "Programme",
+
   "dc.description.note": "Note",
 
   "dc.description.provenance": "Provenance",
 
   "dc.description.sponsorship": "Sponsors",
+
+  "dc.description.type": "Level of study",
 
   "dc.format": "Format",
 
@@ -108,7 +138,11 @@
 
   "dc.relation.ispartofseries": "Series/Report No.",
 
+  "dc.rights": "Rights",
+
   "dc.rights.access": "Access",
+
+  "dc.source": "Source",
 
   "dc.subject": "Subject Keywords",
 
@@ -129,6 +163,8 @@
   "dc.type": "Type",
 
   "dc.type.resrep": "Nature of the work",
+
+  "dc.validated": "Checked",
 
   "education.advisor.department": "Advisor – Department",
 
@@ -229,4 +265,54 @@
   "vocabulary-treeview.tree.description.hierarchical_subjects_en": "Hierarchical subjects (English)",
 
   "vocabulary-treeview.tree.description.hierarchical_subjects_hu": "Hierarchical subjects (Hungarian)",
+
+  "wine.bottle.extent": "Bottle size",
+
+  "wine.bottle.measureunit": "Bottle size unit",
+
+  "wine.bottler": "Bottler",
+
+  "wine.isproducerbottler": "Producer and bottler are the same",
+
+  "wine.iswine": "Wine",
+
+  "wine.label.back": "Back label text",
+
+  "wine.label.designer": "Label designer",
+
+  "wine.label.elements": "Label elements",
+
+  "wine.label.front": "Front label text",
+
+  "wine.label.graphic": "Contains graphic elements",
+
+  "wine.label.graphicelements": "Graphic elements",
+
+  "wine.label.neck": "Neck label text",
+
+  "wine.label.origin": "Designation of origin",
+
+  "wine.label.other": "Particulars",
+
+  "wine.label.printer": "Label printer",
+
+  "wine.label.taxstamp": "Capsule tax stamp text",
+
+  "wine.label.type": "Printing",
+
+  "wine.production.address": "Producer's address",
+
+  "wine.production.settlement": "Place of production",
+
+  "wine.production.vineyard": "Vineyard",
+
+  "wine.puttonyszam": "Puttonyos rating",
+
+  "wine.type.hegyaljai": "Wine type (Tokaj)",
+
+  "wine.type.otherdrink": "Drink type",
+
+  "wine.type.othername": "Drink name",
+
+  "wine.type.otherwine": "Wine type (other)",
 }
