@@ -6,7 +6,21 @@
   //  - search.filters.*: a discovery.xml szűrőneveiből képződnek; browse.*,
   //    menu.section.browse_global_by_*: a local.cfg webui.browse.index.* soraiból
   //    (QREPO-460, QREPO-487). Fallback nincs: hiányzó kulcsnál a nyers kulcs látszik;
-  //  - *hierarchical_subjects_*, subjectHU/EN/DE: a Baptud fás böngészői (QREPO-486).
+  //  - *hierarchical_subjects_*, subjectHU/EN/DE: a Baptud fás böngészői (QREPO-486);
+  //  - access-condition-option.*: a backend access-conditions.xml opcióinak neve
+  //    (feltöltés, tétel-hozzáférés, tömeges hozzáférés-szabályozás); fallback: a nyers név.
+
+  "access-condition-option.administrator": "Zárt (csak adminisztrátor)",
+
+  "access-condition-option.embargo": "Nyilvános egy dátumtól",
+
+  "access-condition-option.institutional-network": "Intézményi hálózaton",
+
+  "access-condition-option.institutional-network-embargo": "Intézményi hálózaton egy dátumtól",
+
+  "access-condition-option.lease": "Nyilvános egy dátumig",
+
+  "access-condition-option.openaccess": "Nyilvános",
 
   "access-status.open.access.listelement.badge": "Szabadon hozzáférhető",
 

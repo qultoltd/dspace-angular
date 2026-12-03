@@ -6,7 +6,21 @@
   //  - search.filters.*: derived from the filter names in discovery.xml; browse.*,
   //    menu.section.browse_global_by_*: from webui.browse.index.* in local.cfg
   //    (QREPO-460, QREPO-487). There is no fallback: a missing key shows raw;
-  //  - *hierarchical_subjects_*, subjectHU/EN/DE: the Baptud tree browses (QREPO-486).
+  //  - *hierarchical_subjects_*, subjectHU/EN/DE: the Baptud tree browses (QREPO-486);
+  //  - access-condition-option.*: option names from the backend's access-conditions.xml
+  //    (upload, item access, bulk access control); falls back to the raw name.
+
+  "access-condition-option.administrator": "Restricted (administrators only)",
+
+  "access-condition-option.embargo": "Open access from a date",
+
+  "access-condition-option.institutional-network": "Institutional network only",
+
+  "access-condition-option.institutional-network-embargo": "Institutional network only, from a date",
+
+  "access-condition-option.lease": "Open access until a date",
+
+  "access-condition-option.openaccess": "Open access",
 
   "browse.comcol.by.advisordepartment": "By Advisor's Department",
 
