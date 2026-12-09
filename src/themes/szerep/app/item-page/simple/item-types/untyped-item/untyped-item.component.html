@@ -109,6 +109,10 @@
       [fields]="['datacite.relation.isReferencedBy']"
       [label]="'item.page.referenced'">
     </ds-item-page-uri-field>
+    <ds-generic-item-page-field [item]="object"
+      [fields]="['dc.relation.ispartof']"
+      [label]="'item.page.source'">
+    </ds-generic-item-page-field>
     <!-- SZEREP: Creative Commons license field instead of the generic license field -->
     <ds-item-page-cc-license-field [item]="object" [variant]="'full'">
     </ds-item-page-cc-license-field>
