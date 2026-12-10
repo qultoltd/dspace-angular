@@ -25,7 +25,7 @@ All custom themes **extend `qulto`** (single-level hierarchy):
 | **qulto** | — | The shared base theme. Carries most overrides (footer, login, header, navbar, home-news, home-page, publication, full-item-page, object-list, item-page DOI/title). |
 | **szerep** | qulto | Navy colours, own logo, CC-license field, SZE access-status badge, table-key translation, collection/community `shortDescription` re-add, search-result list element. |
 | **dspace-lifebelt** | qulto | Webinar banner (`home-news`) only. Minimal. |
-| **pte** | qulto | PEA logo (+ future banner). **No component overrides** — pure CSS-var + headTags. |
+| **pte** | qulto | PEA logo + banner. **No component overrides** — pure CSS-var + headTags. |
 | **kjk** | qulto | KJK logo + banner; publication page adds `hasPart`/`isPartOf` relations. |
 | **gfe** | qulto | GFE logo (64px tall) + Faculty of Theology banner. **No component overrides** — pure CSS-var. |
 
